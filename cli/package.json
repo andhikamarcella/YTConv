@@ -214,7 +214,7 @@
     "isexe": "3.1.5",
     "react": "19.2.8",
     "which": "6.0.0",
-    "ws": "8.21.1"
+    "ws": "8.23.2"
   },
   "devDependencies": {
     "@types/node": "22.20.1",
